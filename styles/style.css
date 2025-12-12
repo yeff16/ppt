@@ -1,32 +1,29 @@
+/* Estilos base */
 body {
-  font-family: Arial;
+  font-family: Arial, sans-serif;
   text-align: center;
+  background-color: white;
+  color: black;
+  transition: background-color 0.8s, color 0.8s;
 }
+
 .opciones button {
   margin: 10px;
   padding: 10px 20px;
 }
+
 #resultado,
 #estadisticas {
   margin-top: 20px;
 }
 
+/* Título principal */
 h1 {
   font-size: 2rem;
   font-weight: bold;
-  text-align: center;
-  margin-top: 10px;
-  margin-bottom: 10px;
+  margin: 10px 0;
   color: red;
   text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
-}
-
-/* Modo claro */
-body {
-  background-color: white;
-  color: black;
-  font-family: Arial, sans-serif;
-  transition: background-color 0.8s, color 0.8s;
 }
 
 /* Modo oscuro */
@@ -35,7 +32,7 @@ body.dark {
   color: #f1f1f1;
 }
 
-/* Alternar tema */
+/* Botón de alternar tema */
 #toggle-theme {
   margin: 15px;
   padding: 10px 20px;
@@ -52,7 +49,7 @@ body.dark {
   background-color: #45a049; /* Verde oscuro */
 }
 
-/* Ajustes opcionales para modo oscuro en el botón */
+/* Ajustes para modo oscuro en el botón */
 body.dark #toggle-theme {
   background-color: #4caf50;
   color: #f1f1f1;
@@ -62,13 +59,11 @@ body.dark #toggle-theme:hover {
   background-color: #2bc523;
 }
 
-/* Estilo para el subtítulo dentro de .opciones */
+/* Subtítulo dentro de .opciones */
 .opciones h3 {
   font-size: 1.5rem;
   font-weight: bold;
-  text-align: center;
-  margin-top: 10px;
-  margin-bottom: 10px;
+  margin: 10px 0;
   color: blueviolet;
   text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
 }
@@ -78,11 +73,8 @@ button {
   background-color: #4caf50;
   border: none;
   border-radius: 10px;
-  color: rgb(255, 255, 255);
+  color: #fff;
   padding: 15px 32px;
-  text-align: center;
-  text-decoration: none;
-  display: inline-block;
   font-size: 20px;
   margin: 4px 2px;
   cursor: pointer;
@@ -94,9 +86,7 @@ button {
 #estadisticas {
   font-size: 1.2rem;
   font-weight: bold;
-  text-align: center;
-  margin-top: 10px;
-  margin-bottom: 10px;
+  margin: 10px 0;
   color: green;
   text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
 }

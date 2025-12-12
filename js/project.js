@@ -64,6 +64,71 @@ function jugar(eleccionUsuario) {
     "resultado"
   ).textContent = `Tú: ${eleccionUsuario} | PC: ${eleccionComputadora} → ${resultado}`;
 
-  // Modo claro/oscuro con persistencia
-  const toggleBtn = document.getElementById("toggle-theme");
+  // Historial (5 Rondas)
+  historial.unshift(
+    `Tú: ${eleccionUsuario} | PC: ${eleccionComputadora} → ${resultado}`
+  );
+  if (historial.length > 5) {
+    historial.pop();
+  }
+
+  actualizarEstadisticas();
+  guardarEstadisticas(); // ✅ ahora sí se guarda cada jugada
 }
+
+// Actualizar estadísticas
+function actualizarEstadisticas() {
+  document.getElementById("total").textContent = total;
+  document.getElementById("usuario").textContent = victUsuario;
+  document.getElementById("computadora").textContent = victComputadora;
+  document.getElementById("empates").textContent = empates;
+
+  const historialElement = document.getElementById("historial");
+  historialElement.innerHTML = "";
+  historial.forEach((ronda) => {
+    const li = document.createElement("li");
+    li.textContent = ronda;
+    historialElement.appendChild(li);
+  });
+}
+
+// Guardar Datos en el LocalStorage
+function guardarEstadisticas() {
+  const stats = {
+    total,
+    victUsuario,
+    victComputadora,
+    empates,
+    historial,
+  };
+  localStorage.setItem("stats", JSON.stringify(stats));
+}
+
+// Reiniciar Estadísticas
+function reiniciar() {
+  total = victUsuario = victComputadora = empates = 0;
+  historial = [];
+  actualizarEstadisticas();
+  localStorage.removeItem("stats");
+  document.getElementById("resultado").textContent = "";
+}
+
+// Modo claro/oscuro
+const toggleBtn = document.getElementById("toggle-theme");
+
+// Al cargar la página, aplicar preferencia guardada
+if (localStorage.getItem("theme") === "dark") {
+  document.body.classList.add("dark");
+}
+
+// Evento para alternar
+toggleBtn.addEventListener("click", () => {
+  document.body.classList.toggle("dark");
+
+  // Guardar preferencia
+  if (document.body.classList.contains("dark")) {
+    localStorage.setItem("theme", "dark");
+  } else {
+    localStorage.setItem("theme", "light");
+  }
+});
