@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Piedra, Papel o Tijeras</title>
+    <link rel="stylesheet" href="../styles/style.css" />
+  </head>
+  <body>
+    <h1>Piedra, Papel o Tijeras</h1>
+    <div class="opciones">
+      <h3>Elige la opcion de tu preferencia:</h3>
+      <button onclick="jugar('piedra')">Piedra</button>
+      <button onclick="jugar('papel')">Papel</button>
+      <button onclick="jugar('tijeras')">Tijeras</button>
+      <button id="toggle-theme">🌙 Cambiar modo</button>
+    </div>
+    <h2>Estadísticas</h2>
+    <div id="resultado"></div>
+    <div id="estadisticas">
+      <p>Total rondas: <span id="total">0</span></p>
+      <p>Victorias usuario: <span id="usuario">0</span></p>
+      <p>Victorias computadora: <span id="computadora">0</span></p>
+      <p>Empates: <span id="empates">0</span></p>
+      <h3>Últimas 5 rondas:</h3>
+      <ol id="historial"></ol>
+    </div>
+    <button onclick="reiniciar()">Reiniciar estadísticas</button>
+    <script src="../js/project.js"></script>
+  </body>
+</html>

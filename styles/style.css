@@ -1,0 +1,102 @@
+body {
+  font-family: Arial;
+  text-align: center;
+}
+.opciones button {
+  margin: 10px;
+  padding: 10px 20px;
+}
+#resultado,
+#estadisticas {
+  margin-top: 20px;
+}
+
+h1 {
+  font-size: 2rem;
+  font-weight: bold;
+  text-align: center;
+  margin-top: 10px;
+  margin-bottom: 10px;
+  color: red;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+/* Modo claro */
+body {
+  background-color: white;
+  color: black;
+  font-family: Arial, sans-serif;
+  transition: background-color 0.8s, color 0.8s;
+}
+
+/* Modo oscuro */
+body.dark {
+  background-color: #121212;
+  color: #f1f1f1;
+}
+
+/* Alternar tema */
+#toggle-theme {
+  margin: 15px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  background-color: #4caf50; /* Verde */
+  color: white;
+  font-size: 16px;
+  transition: background-color 0.3s;
+}
+
+#toggle-theme:hover {
+  background-color: #45a049; /* Verde oscuro */
+}
+
+/* Ajustes opcionales para modo oscuro en el botón */
+body.dark #toggle-theme {
+  background-color: #4caf50;
+  color: #f1f1f1;
+}
+
+body.dark #toggle-theme:hover {
+  background-color: #2bc523;
+}
+
+/* Estilo para el subtítulo dentro de .opciones */
+.opciones h3 {
+  font-size: 1.5rem;
+  font-weight: bold;
+  text-align: center;
+  margin-top: 10px;
+  margin-bottom: 10px;
+  color: blueviolet;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+/* Botones generales */
+button {
+  background-color: #4caf50;
+  border: none;
+  border-radius: 10px;
+  color: rgb(255, 255, 255);
+  padding: 15px 32px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 20px;
+  margin: 4px 2px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+/* Resultado y estadísticas */
+#resultado,
+#estadisticas {
+  font-size: 1.2rem;
+  font-weight: bold;
+  text-align: center;
+  margin-top: 10px;
+  margin-bottom: 10px;
+  color: green;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
